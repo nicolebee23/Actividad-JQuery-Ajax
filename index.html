@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Películas Interactiva</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Header principal -->
+    <header class="header">
+        <h1 class="header__title">🎬 Galería de Películas</h1>
+        <p class="header__subtitle">Descubre películas increíbles con efectos visuales</p>
+    </header>
+
+    <!-- Contenedor principal -->
+    <main class="main">
+        <!-- Barra de filtros -->
+        <div class="filters">
+            <button class="filters__button filters__button--active" data-category="all">Todas</button>
+            <button class="filters__button" data-category="accion">Acción</button>
+            <button class="filters__button" data-category="drama">Drama</button>
+            <button class="filters__button" data-category="comedia">Comedia</button>
+            <button class="filters__button" data-category="scifi">Sci-Fi</button>
+        </div>
+
+        <!-- Loader animado -->
+        <div class="loader" id="loader">
+            <div class="loader__spinner"></div>
+            <p class="loader__text">Cargando películas...</p>
+        </div>
+
+        <!-- Contenedor de películas -->
+        <div class="movies" id="moviesContainer">
+            <!-- Las películas se cargarán aquí dinámicamente -->
+        </div>
+
+        <!-- Modal para detalles -->
+        <div class="modal" id="modal">
+            <div class="modal__overlay" id="modalOverlay"></div>
+            <div class="modal__content">
+                <button class="modal__close" id="modalClose">&times;</button>
+                <div class="modal__body" id="modalBody">
+                    <!-- Contenido del modal se cargará dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
